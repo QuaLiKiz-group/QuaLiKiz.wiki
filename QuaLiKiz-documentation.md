@@ -1,0 +1,3 @@
+- reports (PhD, internship, etc)
+- publications
+- conferences (slides and posters)
