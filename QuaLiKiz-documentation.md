@@ -1,4 +1,4 @@
-- QuaLiKiz history: derivation, quasilinear vs nonlinear fluxes
+- **QuaLiKiz history: derivation, quasilinear vs nonlinear fluxes**
 * Linear gyrokinetic derivation: Bourdelle PhD 2000
 * Linear gyrokinetic derivation: Bourdelle NF 2002
 * Quasilinear gyrokinetic fluxes: Bourdelle PoP 2007
