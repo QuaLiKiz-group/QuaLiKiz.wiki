@@ -16,7 +16,7 @@
 
 **QuaLiKiz Neural Network regression**
 * 5D proof of principle demonstration, with kinetic ions only: Breton internship report 2015
-* 5D proof of principle demonstration, with kinetic ions only: Citrin NF letter 2015
-* 5D proof of principle demonstration, with kinetic ions and electrons: Redondo internship report 2016
+* [5D proof of principle demonstration, with kinetic ions only: Citrin NF letter 2015](https://github.com/QuaLiKiz-group/QuaLiKiz-documents/blob/master/journal_publications/citrin_nf2015.pdf)
+* [5D proof of principle demonstration, with kinetic ions and electrons: Redondo internship report 2016](https://github.com/QuaLiKiz-group/QuaLiKiz-documents/blob/master/journal_publications/Redondo_stage2015.pdf)
 * [5D proof of principle demonstration, with kinetic ions and electrons: Citrin oral Varenna 2016](https://github.com/QuaLiKiz-group/QuaLiKiz-documents/blob/master/conferences/JCitrin%20Varenna%202016%20qualikiz%20talk.pdf)
 
