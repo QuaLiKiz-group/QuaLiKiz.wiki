@@ -12,7 +12,7 @@
 **QuaLiKiz in integrated modelling framework, compared to measurements**
 * [QuaLiKiz in CRONOS to model the density profile evolution at JET: Baiocchi NF 2015](https://github.com/QuaLiKiz-group/QuaLiKiz-documents/blob/master/journal_publications/baiocchi_nf2015.pdf)
 * [QuaLiKiz in JETTO on various JET hybrid and baseline pulses: Citrin poster EPS 2016](https://github.com/QuaLiKiz-group/QuaLiKiz-documents/blob/master/conferences/JCitrin_2016_EPS_Leuven_POSTER.pdf)
-* QuaLiKiz in JETTO on various JET hybrid and baseline pulses: Citrin oral Varenna 2016 and Citrin 2017 in preparation
+* [QuaLiKiz in JETTO on various JET hybrid and baseline pulses: Citrin oral Varenna 2016](https://github.com/QuaLiKiz-group/QuaLiKiz-documents/blob/master/conferences/JCitrin%20Varenna%202016%20qualikiz%20talk.pdf) and Citrin 2017 in preparation
 
 **QuaLiKiz Neural Network regression**
 * 5D proof of principle demonstration, with kinetic ions only: Breton internship report 2015
