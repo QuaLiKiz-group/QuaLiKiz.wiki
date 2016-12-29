@@ -5,7 +5,7 @@
 * [Quasilinear versus nonlinear fluxes: Casati NF 2009](https://github.com/QuaLiKiz-group/QuaLiKiz-documents/blob/master/journal_publications/casati_nf09.pdf)
 * [Quasilinear versus nonlinear fluxes: Casati PhD 2009](https://github.com/QuaLiKiz-group/QuaLiKiz-documents/blob/master/reports/casati_thesis.pdf)
 * [Quasilinear versus nonlinear fluxes: Citrin PoP 2012](https://github.com/QuaLiKiz-group/QuaLiKiz-documents/blob/master/journal_publications/citrin2012POP_GENEQLKlows.pdf)
-* [**Adivsed reading, summarizing previous publications**: Summary of quasilinear flux derivation and validation against both nonlinear codes and experimental results: Bourdelle Habilitation à Diriger des Recherches 2015](https://github.com/QuaLiKiz-group/QuaLiKiz-documents/blob/master/reports/HDR_bourdelle_jan2015_final_more_details.pdf)
+* [**Advised 1st reading, summarizing previous publications**: linear and quasilinear flux derivation and validation against both nonlinear codes and experimental results: Bourdelle, Habilitation à Diriger des Recherches 2015](https://github.com/QuaLiKiz-group/QuaLiKiz-documents/blob/master/reports/HDR_bourdelle_jan2015_final_more_details.pdf)
 * [Linear gyrokinetic impact of s-alpha: QuaLiKiz vs GENE: Linder internship report 2016](https://github.com/QuaLiKiz-group/QuaLiKiz-documents/blob/master/reports/linder_oliver_internship_report_160902.pdf)
 * [Recent numerical updates, and results in the integrated modeling framework: Citrin oral Varenna 2016](https://github.com/QuaLiKiz-group/QuaLiKiz-documents/blob/master/conferences/JCitrin%20Varenna%202016%20qualikiz%20talk.pdf) and Citrin 2017 in preparation
 
