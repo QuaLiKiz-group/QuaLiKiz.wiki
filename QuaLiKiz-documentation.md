@@ -6,6 +6,7 @@ You will find below an updated documentation about:
 
 **QuaLiKiz Neural Network regression**
 
+***
 
 **QuaLiKiz history: derivation, quasilinear vs nonlinear fluxes**
 * [Linear gyrokinetic derivation: Bourdelle PhD 2000](https://github.com/QuaLiKiz-group/QuaLiKiz-documents/blob/master/reports/these_bourdelle.pdf)
