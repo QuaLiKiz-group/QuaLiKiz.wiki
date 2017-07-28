@@ -65,16 +65,25 @@ From matlab:
 ">>plot_QLK_output"
 
 Here are the plotted QuaLiKiz results, for the pulse 92436, userid gszepesi, sequence number 1056, at 51 s.:
+
 A summary of the main input data:  
-The most unstable growth rate vs wave number and x:   
+
+The most unstable growth rate vs wave number and x: 
+  
 The spectra at a given normalized radius: 
+
 The energy fluxes:  
+
 A check of ambipolarity calculated using the fluxes or using the D and V decomposition:  
+
 The particle fluxes, with the various contributions to the convective velocity:
    
 **To commit a change or a new programme to the GIT repository**
 git add nameofprog
+
 git commit -m "your comments”
+
 git push origin CEA-QuaLiKiz
+
 git branch (to know on which branch your are)
 
