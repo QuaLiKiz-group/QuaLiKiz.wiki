@@ -1,8 +1,11 @@
 You will find below an updated documentation about:
 
 **Downloading QuaLiKiz**
+
 **Compiling QuaLiKiz**
+
 **Interfacing QuaLiKiz stand alone for JETTO run** 
+
 **Commit a change to the GIT repository**
 
 ***
