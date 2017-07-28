@@ -66,17 +66,32 @@ From matlab:
 
 Here are the plotted QuaLiKiz results, for the pulse 92436, userid gszepesi, sequence number 1056, at 51 s.:
 
-A summary of the main input data:  
+A summary of the main input data:
 
-The most unstable growth rate vs wave number and x: 
-  
-The spectra at a given normalized radius: 
+![](https://github.com/QuaLiKiz-group/QuaLiKiz-documents/blob/master/wiki/images/summary_main_input.png)
 
-The energy fluxes:  
+The most unstable growth rate vs wave number and x:
 
-A check of ambipolarity calculated using the fluxes or using the D and V decomposition:  
+![](https://github.com/QuaLiKiz-group/QuaLiKiz-documents/blob/master/wiki/images/most_unstable_growth.png)
+
+The spectra at a given normalized radius:
+
+![](https://github.com/QuaLiKiz-group/QuaLiKiz-documents/blob/master/wiki/images/spectra_normalized_radius.png)
+
+The energy fluxes:
+
+![](https://github.com/QuaLiKiz-group/QuaLiKiz-documents/blob/master/wiki/images/energy_flux.png)
+
+A check of ambipolarity calculated using the fluxes or using the D and V decomposition:
+
+![](https://github.com/QuaLiKiz-group/QuaLiKiz-documents/blob/master/wiki/images/D_V_flux_decomposition.png)
 
 The particle fluxes, with the various contributions to the convective velocity:
+
+![](https://github.com/QuaLiKiz-group/QuaLiKiz-documents/blob/master/wiki/images/el_particle_flux.png)
+![](https://github.com/QuaLiKiz-group/QuaLiKiz-documents/blob/master/wiki/images/ion_particle_flux.png)
+![](https://github.com/QuaLiKiz-group/QuaLiKiz-documents/blob/master/wiki/images/ion2_particle_flux.png)
+
    
 **To commit a change or a new programme to the GIT repository**
 git add nameofprog
