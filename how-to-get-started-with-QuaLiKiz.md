@@ -33,7 +33,8 @@ Compiling QuaLiKiz in the JAC envt
 Log on Freia machines (required modules for compilation are not available on Jacs).
 If in bash, change your shell to csh: $exec /bin/csh
 Before compiling, in your .cshrc initialization file, include the command "setenv OMP_NUM_THREADS 2". You also need to have the NAG library loaded, so add "module load nag". Retype csh to reload the shell. Now you can compile:
-cd yourdir/src 
+cd yourdir/src
+ 
 ./makejac.sh 
 
 **Interfacing QuaLiKiz stand alone for JETTO run: prepare, send and look at results** 
@@ -41,10 +42,15 @@ cd yourdir/src
 1. Preparing an input file for QuaLiKiz based on a cataloged JETTO run at a given time:
 In yourdir /tools, are stored the matlab tools you need to use to read a chosen JETTO run and prepare QuaLiKiz input files. 
 From QuaLiKiz, open matlab, then type
+
 ">> newrun"
+
 Chose the name of your new run directory, you will then be automatically put in this new run directory.
+
 ">>input_QLK_fromJETTO"
-You will be asked to give a name to your batch job which you can leave blank, you will then be asked for the pulse number, the JETTO run user ID, its sequence number. You will be asked to choose the time of the analysis. Finally you will have to choose the radial range you want to cover and the number of radial positions at which you want to calculate the unstable mode spectra and the quasilinear fluxes. 
+
+You will be asked to give a name to your batch job which you can leave blank, you will then be asked for the pulse number, the JETTO run user ID, its sequence number. You will be asked to choose the time of the analysis. Finally you will have to choose the radial range you want to cover and the number of radial positions at which you want to calculate the unstable mode spectra and the quasilinear fluxes.
+ 
 A figure displaying the main key parameters for the linear stability allows you to check that the parameters you have been reading are the ones you were expecting. 
 
 2. Sending a QuaLiKiz stand-alone run
@@ -55,7 +61,9 @@ For 25 radial points, 8 wave numbers on 8 processors it will take approximativel
 
 3. Plotting QuaLiKiz’ s results 
 From matlab:
+
 ">>plot_QLK_output"
+
 Here are the plotted QuaLiKiz results, for the pulse 92436, userid gszepesi, sequence number 1056, at 51 s.:
 A summary of the main input data:  
 The most unstable growth rate vs wave number and x:   
