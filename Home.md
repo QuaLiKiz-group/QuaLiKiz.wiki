@@ -6,3 +6,4 @@ and angular momentum fluxes. It is coupled in integratted modelling plateforms s
 
 [**QuaLiKiz documentation**](https://github.com/QuaLiKiz-group/QuaLiKiz/wiki/QuaLiKiz-documentation) (PhD reports, publications, recent conference slides and more)
 
+[**How to get started with QuaLiKiz **](https://github.com/QuaLiKiz-group/QuaLiKiz/wiki/QuaLiKiz-documentation) (downloading, compiling, interfacing, scanning and more)
