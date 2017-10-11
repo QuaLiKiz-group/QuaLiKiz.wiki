@@ -34,6 +34,7 @@ You will find below an updated documentation about:
 * [5D proof of principle demonstration, with kinetic ions and electrons: Redondo internship report 2016](https://github.com/QuaLiKiz-group/QuaLiKiz-documents/blob/master/journal_publications/Redondo_stage2015.pdf)
 * [5D proof of principle demonstration, with kinetic ions and electrons: Citrin oral Varenna 2016](https://github.com/QuaLiKiz-group/QuaLiKiz-documents/blob/master/conferences/JCitrin%20Varenna%202016%20qualikiz%20talk.pdf)
 * [5D with kinetic ions and electrons inside RAPTOR: Citrin poster EPS2017](https://github.com/QuaLiKiz-group/QuaLiKiz-documents/blob/master/conferences/Citrin_EPS2017.pdf)
-* [9D database and Neural Network regression: Van De Plassche poster EPS2017](https://github.com/QuaLiKiz-group/QuaLiKiz-documents/blob/master/conferences/VanDePlassche_EPS17.pdf)
+* [9D database and Neural Network regression: van de Plassche poster EPS2017](https://github.com/QuaLiKiz-group/QuaLiKiz-documents/blob/master/conferences/VanDePlassche_EPS17.pdf)
+* [Realtime capable turbulent transport modelling using neural network: van de Plassche master thesis](https://github.com/QuaLiKiz-group/QuaLiKiz-documents/blob/master/reports/2017_karel_van_de_plassche-master_thesis.pdf)
 * [Towards a 22D database for Neural Network regression based on JET measurements: Ho poster EPS2017](https://github.com/QuaLiKiz-group/QuaLiKiz-documents/blob/master/conferences/Ho_EPS2017.pdf)
 
