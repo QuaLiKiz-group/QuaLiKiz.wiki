@@ -1,6 +1,6 @@
 You will find below an updated documentation about:
 
-[[Downloading QuaLiKiz|how to get started with QuaLiKiz/downloading qualikiz]]
+[[Downloading QuaLiKiz|how to get started with QuaLiKiz#downloading qualikiz]]
 
 **Compiling QuaLiKiz**
 
