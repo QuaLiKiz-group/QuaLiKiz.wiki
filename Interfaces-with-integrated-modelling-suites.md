@@ -2,7 +2,6 @@
 You will find below an updated documentation about:
 - [[How to get started|Interfaces with integrated modelling suites# how to get started]]
 - [[Interfacing QuaLiKiz stand-alone for JETTO run|Interfaces with integrated modelling suites#interfacing qualikiz stand-alone for jetto run]]
-- [[Submit changes to QuaLiKiz and tools|Interfaces with integrated modelling suites#submit changes to qualikiz and tools]]
 
 ***
 ## How to get started
