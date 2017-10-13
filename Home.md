@@ -1,5 +1,4 @@
 # Welcome to the QuaLiKiz wikipages!
-Note that this wiki-page is still under construction. Also, the open-sourcing of QuaLiKiz itself is still in progress. Please visit back on **15th of October** for a significantly better experience!
 
 ## What is QuaLiKiz?
 QuaLiKiz is a quasilinear gyrokinetic code rapid enough to ease systematic interface with
