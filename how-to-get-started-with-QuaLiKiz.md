@@ -1,6 +1,6 @@
 You will find below an updated documentation about:
 
-**Downloading QuaLiKiz**
+[[Downloading QuaLiKiz|how to get started with QuaLiKiz/downloading qualikiz]]
 
 **Compiling QuaLiKiz**
 
@@ -9,7 +9,7 @@ You will find below an updated documentation about:
 **Commit a change to the GIT repository**
 
 ***
-**Downloading QuaLiKiz**
+# Downloading QuaLiKiz
 
 1.	You need to be recognized on the GitHub where QuaLiKiz is and ask for a GitHub account here (July 2017): https://github.com/QuaLiKiz-group/QuaLiKiz or by contacting Jonathan Citrin j.citrin@differ.nl, Karel Van den Plassche k.l.vandeplassche@differ.nl or Clarisse Bourdelle Clarisse.bourdelle@cea.fr 
 
