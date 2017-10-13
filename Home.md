@@ -8,4 +8,4 @@ and angular momentum fluxes. It is coupled in integrated modelling platforms suc
 ## QuaLiKiz documentation
 [PhD reports, publications, recent conference slides and more](https://github.com/QuaLiKiz-group/QuaLiKiz/wiki/QuaLiKiz-documentation) 
 
-[**Interfaces with integrated modelling suites**](https://github.com/QuaLiKiz-group/QuaLiKiz/wiki/Interfaces-with-integrated-modelling-suites) (downloading, compiling, interfacing, scanning and more)
+[**Interfaces with integrated modelling suites**](https://github.com/QuaLiKiz-group/QuaLiKiz/wiki/Interfaces-with-integrated-modelling-suites) 
