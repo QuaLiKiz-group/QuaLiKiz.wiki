@@ -1,14 +1,14 @@
 You will find below an updated documentation about:
+* [[QuaLiKiz history: derivation, quasilinear vs nonlinear fluxes|QuaLiKiz-documentation#qualikiz-history-derivation-quasilinear-vs-nonlinear-fluxes]]
+* [[QuaLiKiz in integrated modelling framework, compared to measurements|QuaLiKiz-documentation#qualikiz-in-integrated-modelling-framework-compared-to-measurements]]
+* [[QuaLiKiz Neural Network regression|QuaLiKiz-documentation#qualikiz-neural-network-regression]]
 
-**QuaLiKiz history: derivation, quasilinear vs nonlinear fluxes**
 
-**QuaLiKiz in integrated modelling framework, compared to measurements**
 
-**QuaLiKiz Neural Network regression**
 
 ***
 
-**QuaLiKiz history: derivation, quasilinear vs nonlinear fluxes**
+## QuaLiKiz history: derivation, quasilinear vs nonlinear fluxes
 * [Linear gyrokinetic derivation: Bourdelle PhD 2000](https://github.com/QuaLiKiz-group/QuaLiKiz-documents/blob/master/reports/these_bourdelle.pdf)
 * [Linear gyrokinetic derivation: Bourdelle NF 2002](https://github.com/QuaLiKiz-group/QuaLiKiz-documents/blob/master/journal_publications/Bourdelle_NucFus02.pdf)
 * [Quasilinear gyrokinetic fluxes: Bourdelle PoP 2007](https://github.com/QuaLiKiz-group/QuaLiKiz-documents/blob/master/journal_publications/bourdelle_pop07.pdf)
@@ -19,7 +19,7 @@ You will find below an updated documentation about:
 * [Linear gyrokinetic impact of s-alpha: QuaLiKiz vs GENE: Linder internship report 2016](https://github.com/QuaLiKiz-group/QuaLiKiz-documents/blob/master/reports/linder_oliver_internship_report_160902.pdf)
 * [Recent numerical updates, and results in the integrated modeling framework: Citrin oral Varenna 2016](https://github.com/QuaLiKiz-group/QuaLiKiz-documents/blob/master/conferences/JCitrin%20Varenna%202016%20qualikiz%20talk.pdf) and Citrin 2017 in preparation
 
-**QuaLiKiz in integrated modelling framework, compared to measurements**
+## QuaLiKiz in integrated modelling framework, compared to measurements
 * [QuaLiKiz in CRONOS to model the density profile evolution at JET: Baiocchi NF 2015](https://github.com/QuaLiKiz-group/QuaLiKiz-documents/blob/master/journal_publications/baiocchi_nf2015.pdf)
 * [QuaLiKiz in JETTO on various JET hybrid and baseline pulses: Citrin poster EPS 2016](https://github.com/QuaLiKiz-group/QuaLiKiz-documents/blob/master/conferences/JCitrin_2016_EPS_Leuven_POSTER.pdf)
 * [QuaLiKiz in JETTO on various JET hybrid and baseline pulses: Citrin oral Varenna 2016](https://github.com/QuaLiKiz-group/QuaLiKiz-documents/blob/master/conferences/JCitrin%20Varenna%202016%20qualikiz%20talk.pdf) and Citrin 2017 in preparation
@@ -28,7 +28,7 @@ You will find below an updated documentation about:
 * [QuaLiKiz in JETTO applied to an AUG pulse: Linder poster EPS2017](https://github.com/QuaLiKiz-group/QuaLiKiz-documents/blob/master/conferences/Linder_EPS2017.pdf)
 * [QuaLiKiz in JETTO for particle transport vs collisionality: Tala poster EPS2017](https://github.com/QuaLiKiz-group/QuaLiKiz-documents/blob/master/conferences/Tala_EPS2017.pdf)
 
-**QuaLiKiz Neural Network regression**
+## QuaLiKiz Neural Network regression
 * 5D proof of principle demonstration, with kinetic ions only: Breton internship report 2015
 * [5D proof of principle demonstration, with kinetic ions only: Citrin NF letter 2015](https://github.com/QuaLiKiz-group/QuaLiKiz-documents/blob/master/journal_publications/citrin_nf2015.pdf)
 * [5D proof of principle demonstration, with kinetic ions and electrons: Redondo internship report 2016](https://github.com/QuaLiKiz-group/QuaLiKiz-documents/blob/master/journal_publications/Redondo_stage2015.pdf)
