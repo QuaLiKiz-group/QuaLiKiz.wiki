@@ -75,33 +75,4 @@ The particle fluxes, with the various contributions to the convective velocity:
 ![](https://github.com/QuaLiKiz-group/QuaLiKiz-documents/blob/master/wiki/images/ion_particle_flux.png)
 ![](https://github.com/QuaLiKiz-group/QuaLiKiz-documents/blob/master/wiki/images/ion2_particle_flux.png)
 
-   
-## Submit changes to QuaLiKiz and tools
-The standard way to make changes to a GitHub repository that you don't own (like the QuaLiKiz or QuaLiKiz-matlabtools repository), you create a personal repository, and then create a pull request, as described [here](https://help.github.com/articles/fork-a-repo/). If you are a QuaLiKiz developer yourself (you have write access to the repository), you don't need to fork. After you have forked, you can make changes like this:
-
-1. Add your program to your local repository
-
-```
-git add nameofprog
-```
-
-2. Check the current status (optional, but recommended)
-
-```
-git status
-```
-
-3. If you're happy with the current status, commit your changes:
-
-```
-git commit -m "your comments”
-```
-
-4. Upload your changes to the server (your personal forked repository, not to the general one!)
-
-```
-git push
-```
-
-As soon as you're ready to share your work with the mainline, create a [pull request](https://help.github.com/articles/about-pull-requests/)
-
+ 
