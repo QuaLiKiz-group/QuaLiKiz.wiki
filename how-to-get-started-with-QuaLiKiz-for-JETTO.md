@@ -1,7 +1,7 @@
 You will find below an updated documentation about:
 - [[Downloading and installing QuaLiKiz|how to get started with QuaLiKiz for JETTO#downloading and installing qualikiz]]
-- [[Interfacing QuaLiKiz stand-alone for JETTO run|how to get started with QuaLiKiz for JETTO#Interfacing QuaLiKiz stand-alone for JETTO run]]
-- [[Submit changes to QuaLiKiz and tools|how to get started with QuaLiKiz for JETTO#Submit changes to QuaLiKiz and tools]]
+- [[Interfacing QuaLiKiz stand-alone for JETTO run|how to get started with QuaLiKiz for JETTO#interfacing qualikiz stand-alone for jetto run]]
+- [[Submit changes to QuaLiKiz and tools|how to get started with QuaLiKiz for JETTO#submit changes to qualikiz and tools]]
 
 ***
 ## Downloading and installing QuaLiKiz
