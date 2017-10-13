@@ -38,3 +38,5 @@ You will find below an updated documentation about:
 * [Realtime capable turbulent transport modelling using neural network: van de Plassche master thesis](https://github.com/QuaLiKiz-group/QuaLiKiz-documents/blob/master/reports/2017_karel_van_de_plassche-master_thesis.pdf)
 * [Towards a 22D database for Neural Network regression based on JET measurements: Ho poster EPS2017](https://github.com/QuaLiKiz-group/QuaLiKiz-documents/blob/master/conferences/Ho_EPS2017.pdf)
 
+## Interfaces with integrated modelling suites
+* [Setting up standalone runs based on a catalogued JETTO run]
