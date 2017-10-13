@@ -1,10 +1,11 @@
+# Guide for JETTO users: interfacing with standalone version of QuaLiKiz
 You will find below an updated documentation about:
-- [[Downloading and installing QuaLiKiz|how to get started with QuaLiKiz for JETTO#downloading and installing qualikiz]]
+- [[How to get started#How to get started]]
 - [[Interfacing QuaLiKiz stand-alone for JETTO run|how to get started with QuaLiKiz for JETTO#interfacing qualikiz stand-alone for jetto run]]
 - [[Submit changes to QuaLiKiz and tools|how to get started with QuaLiKiz for JETTO#submit changes to qualikiz and tools]]
 
 ***
-## Downloading and installing QuaLiKiz
+## How to get started
 You can find the latest download and installation instruction in the [QuaLiKiz repository](https://github.com/QuaLiKiz-group/QuaLiKiz/blob/master/README.md)
 
 To make life easier (no username password verification needed for access), you can upload your [SSH key to your GitHub account](https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/)
