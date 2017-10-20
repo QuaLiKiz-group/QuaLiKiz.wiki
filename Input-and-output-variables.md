@@ -209,11 +209,13 @@ Where D is the ion particle diffusivity as calculated without poloidal asymmmetr
 
 #### npol
  Ion density poloidal profiles (due to poloidal asymmetries). Radial coordinate varies by column, poloidal by row, and this is repeated for every ion. Thus, e.g., for 3 ions and 64 poloidal gridpoints, this output array will have 192 rows
+
+### Sanity checks
 #### ck
-Consistency check on electron/ion particle transport. 100*(epf - (-dfe*dne/dr + (vce+vte)*ne) )/epf. Should be on the order of relacc2*100. 
+Consistency check on electron/ion particle transport. 100*(epf - (-dfe\*dne/dr + (vce+vte)\*ne) )/epf. Should be on the order of relacc2\*100. 
 
 #### cke
-Consistency check on electron/ion energy transport. 100*(eef - (-chiee*dTe/dr + (vece+vene+vere)*Te) )/eef. Should be on the order of relacc2*100.
+Consistency check on electron/ion energy transport. 100*(eef - (-chiee\*dTe/dr + (vece+vene+vere)\*Te) )/eef. Should be on the order of relacc2\*100.
 
 ## Primitives
 The following files are also saved to disk. You are on your own here though!
