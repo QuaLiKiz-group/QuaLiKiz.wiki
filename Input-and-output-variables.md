@@ -155,13 +155,23 @@ Filename                     | Full name                                 | `phys
 gam                          | Growth rate                               | 0
 ome                          | Frequency                                 | 0
 
-### Misc
-Work In Progress
-
+### Poloidal asymmetry
 #### ecoefs
 Poloidal asymmetry 'e-coefficients' calculated for benchmarking with GKW and NEO and for calculating the cftrans 
 coefficients. There are 13 such coefficients. This array contains 13 columns (1 per coefficient), and nion+1 rows. 
 The 1st row corresponds to electrons, and the next rows to the ions. This is repeated for each radial point. 
+
+We use the following auxilliary definitions:
+
+Definition                                                                                                           | Description
+-------------------------------------------------------------------------------------------------------------------- | -------------
+![A \equiv T_\perp / T_\parallel](http://mathurl.com/ycq5hzcl.png)                                                   | Anisotropy at the LFS
+![P \equiv \frac{1}{A-(A-1)\frac{1+{\epsilon}\cos\theta}{1+\epsilon}}](http://mathurl.com/ya2y46yn.png)              | Poloidally dependent anisotropy assuming small inverse aspect ratio (consistent wtih QuaLiKiz geometry)
+![E \equiv Ze \Phi(r, \theta) - \frac{m \Omega^2(r)}{2}(R^2(\theta,r) - R^2_{LFS})](http://mathurl.com/ybr8fblz.png) | The energy including rotational kinetic and electrostatic energy. Species dependent.
+![\Phi](http://mathurl.com/pgkuxwr.png)                                                                              | Electrostatic potential as calculated by quasineutrality along the field line.
+![\Omega](http://mathurl.com/6gtoow5.png)                                                                            | Angular velocity.
+![\langle \cdot \rangle](http://mathurl.com/y9oy5hup.png)                                                            | Operator denotes a flux surface average.
+M                                                                                                                    | Mach number normalized by the ion sound speed.
 
 ecoef number | Definition
 ------------ | ---------------------------------------
@@ -182,24 +192,20 @@ ecoef12      | ![(n_{LFS}-n_{HFS}) / \langle n \rangle](http://mathurl.com/y86ta
 #### cftrans
 Ion transport coefficients following post-processing due to poloidal asymmetries. Imporant for heavy impurity transport.
  There are 6 columns corresponding to the different coefficients as defined below. The rows correspond to radial coordinates.
-This is then repeated for every ion. e.g., for 5 ions and 16 radial gridpoints, there will be 80 rows. Column 1 is generalized
-diffusivity . Column 2 is generalized thermopinch. Column 3 is generalized compression pinch. Column 4 is the ''2D thermopinch''.
-Column 5 the ''2D rotodiffusion pinch'' . Column 6 is the ''2D pure pinch''. 'Generalized' means here that the 2D poloidal density
-weighting is taken into account (i.e. with ecoef0). '2D' means that the all the geometric asymmetry effects are taken into account. Specifically:
+This is then repeated for every ion. e.g., for 5 ions and 16 radial gridpoints, there will be 80 rows.
 
-cftrans1 = $D{\cdot}\mathrm{ecoef0}$
+Filename     | Full name                                 | Definition                                              
+------------ | ----------------------------------------- | -------------------------------------------------------------------
+cftrans1     | Generalized diffusivity                   | ![D \cdot \mathrm{ecoef0}](http://mathurl.com/yayrjwqs.png)
+cftrans2     | Generalized thermo pinch                  | ![V_t \cdot \mathrm{ecoef0}](http://mathurl.com/ycjqlcqr.png)
+cftrans3     | Generalized compression pinch             | ![V_c \cdot \mathrm{ecoef0}](http://mathurl.com/y7gx8tlu.png)
+cftrans4     | 2D thermo pinch                           | ![\frac{1}{R} A_{ti} D \left(\mathrm{ecoef1} - \mathrm{ecoef3} \frac{m({\Omega_{tor}}R)^2}{2T} \right)](http://mathurl.com/ya84rewg.png)            
+cftrans5     | 2D rotodiffusion pinch                    | ![\frac{2}{R} D \cdot M \cdot \mathrm{Aupar} \cdot (c_{ref}/c_{th}) \sqrt{1+(\epsilon/q)^2} \mathrm{ecoef3}](http://mathurl.com/ycgrv6jw.png)       
+cftrans6     | 2D Pure pinch                             | ![\frac{1}{R} D \left(\mathrm{ecoef2} - \mathrm{ecoef7} - 2M^2 \left( \mathrm{ecoef8} + \mathrm{ecoef9} \right) \right)](http://mathurl.com/ybcqwvs3.png)
+ 
+Where D is the ion particle diffusivity as calculated without poloidal asymmmetries.                                 
 
-cftrans2 = $V_t{\cdot}\mathrm{ecoef0}$
-
-cftrans3 = $V_c{\cdot}\mathrm{ecoef0}$
-
-cftrans4 = $\frac{1}{R}A_{ti}D(\mathrm{ecoef1}-\mathrm{ecoef3}\frac{m({\Omega_{tor}}R)^2}{2T})$
-
-cftrans5 = $\frac{2}{R}D{\cdot}M{\cdot}\mathrm{Aupar}{\cdot}(c_{ref}/c_{th})\sqrt{1+(\epsilon/q)^2}\mathrm{ecoef3}$
-
-cftrans6 = $\frac{1}{R}D(\mathrm{ecoef2} - \mathrm{ecoef7} - 2M^2( \mathrm{ecoef8} + \mathrm{ecoef9}))$
-
-Where $D$ is the ion particle diffusivity as calculated without poloidal asymmmetries. 
+'Generalized' means here that the 2D poloidal density weighting is taken into account (i.e. with ecoef0). '2D' means that the all the geometric asymmetry effects are taken into account.
 
 #### npol
  Ion density poloidal profiles (due to poloidal asymmetries). Radial coordinate varies by column, poloidal by row, and this is repeated for every ion. Thus, e.g., for 3 ions and 64 poloidal gridpoints, this output array will have 192 rows
