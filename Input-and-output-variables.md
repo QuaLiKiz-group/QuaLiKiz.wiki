@@ -1,0 +1,1 @@
+![At_s \equiv - \frac{R_0}{T_s} \frac{\text{d} T_s}{\text{d}{r}}](http://mathurl.com/y8a69k5l.png)
