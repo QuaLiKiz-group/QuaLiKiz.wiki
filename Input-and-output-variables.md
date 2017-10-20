@@ -162,32 +162,22 @@ Work In Progress
 Poloidal asymmetry 'e-coefficients' calculated for benchmarking with GKW and NEO and for calculating the cftrans 
 coefficients. There are 13 such coefficients. This array contains 13 columns (1 per coefficient), and nion+1 rows. 
 The 1st row corresponds to electrons, and the next rows to the ions. This is repeated for each radial point. 
-ecoef0 = ${\langle}Pe^{-E/T}{\rangle}$
 
-ecoef1 = ${\langle}\frac{Ze}{T}{\Phi}Pe^{-E/T}{\rangle}$
-
-ecoef2 = $a{\langle}\frac{Ze}{T}{\Phi^\prime}Pe^{-E/T}{\rangle}$
-
-ecoef3 = $\frac{1}{a^2}{\langle}(R^2(\theta)-R^2_{LFS})Pe^{-E/T}{\rangle}$
-
-ecoef4 = $\frac{2}{a}{\langle}(R(\theta)R^\prime(\theta)-R_{LFS}R^\prime_{LFS})Pe^{-E/T}{\rangle}$
-
-ecoef5 = 0 (in Hamada coordinates)
-
-ecoef6 = $a{\langle}P^{\prime}e^{-E/T}{\rangle}$
-
-ecoef7 = ${\langle}Pe^{-E/T}\frac{s}{\epsilon}\theta\frac{\partial\Phi}{{\partial}\theta}{\rangle}$
-
-ecoef8 =${\langle}Pe^{-E/T}(1+{\epsilon}cos\theta)(cos\theta+s{\theta}sin\theta){\rangle}$
-
-ecoef9 = $\frac{2}{R}{\langle}-R_{LFS}\frac{dR_{LFS}}{dr}Pe^{-E/T}{\rangle}$
-
-ecoef10 = $R{\cdot}{\langle}dn/dr{\rangle}/{\langle}n{\rangle}$
-
-ecoef11 = ${\langle}n{\rangle}$
-
-ecoef12 = Asymmetry factor $(n_{LFS}-n_{HFS})/{\langle}n{\rangle}$
-Work In Progress
+ecoef number | Definition
+------------ | ---------------------------------------
+ecoef0       | ![\langle P e^{-E/T} \rangle](http://mathurl.com/y84j27u9.png)
+ecoef1       | ![\langle \frac{Ze}{T} \Phi Pe^{-E/T} \rangle](http://mathurl.com/ybvzhx9p.png)
+ecoef2       | ![a \langle \frac{Ze}{T} \Phi^\prime Pe^{-E/T} \rangle](http://mathurl.com/y9j2o4lx.png)
+ecoef3       | ![\frac{1}{a^2} \langle \left( R^2(\theta) - R^2_{LFS} \right) P e^{-E/T} \rangle](http://mathurl.com/ybnlmepr.png)
+ecoef4       | ![\frac{2}{a} \langle \left( R(\theta) R^\prime(\theta) - R_{LFS} R^\prime_{LFS} \right) P e^{-E/T} \rangle](http://mathurl.com/ybrkhqwa.png)
+ecoef5       | 0 (in Hamada coordinates)
+ecoef6       | ![a \langle P^{\prime e^{-E/T} \rangle](http://mathurl.com/y9nbpyvb.png)
+ecoef7       | ![\langle Pe^{-E/T} \frac{s}{\epsilon} \theta \frac{\partial\Phi}{{\partial}\theta} \rangle](http://mathurl.com/ybfujhwj.png)
+ecoef8       | ![\langle Pe^{-E/T} \left(1 + \epsilon \cos\theta)(\cos\theta+ s \theta \sin\theta \right) \rangle](http://mathurl.com/yahhanw2.png)
+ecoef9       | ![\frac{2}{R} \langle -R_{LFS} \frac{\text{d} R_{LFS}}{\text{d}r} P e^{-E/T} \rangle](http://mathurl.com/y8g6bw8u.png)
+ecoef10      | ![R \cdot \langle \text{d}n/\text{d}r \rangle / \langle n \rangle](http://mathurl.com/y9s8zlut.png)
+ecoef11      | ![\langle n \rangle](http://mathurl.com/ybn53bqx.png)
+ecoef12      | ![(n_{LFS}-n_{HFS}) / \langle n \rangle](http://mathurl.com/y86tas9l.png) (Assymmetry factor)
 
 #### cftrans
 Ion transport coefficients following post-processing due to poloidal asymmetries. Imporant for heavy impurity transport.
