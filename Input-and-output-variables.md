@@ -22,7 +22,7 @@ verbose                      | Verbose output to STDOUT/STDERR
 ## Physical
 Filename                     | Full name                                 | Units | Definition
 ---------------------------- | ----------------------------------------- | ----- | -------------------------------------------------------------------
-kthetarhos                   | Array of wavenumbers                      | -     | ![k_\theta \rho_s \equiv \frac{T_e m_i}{q_e B}](http://mathurl.com/y7p5n6lo.png) (check this!)
+kthetarhos                   | Array of wavenumbers                      | -     | ![k_\theta \rho_s \equiv k_\theta\frac{\sqrt{T_e m_i}}{q_e B}](http://mathurl.com/y7p5n6lo.png) 
 dimn                         | Size of wavenumber array                  | -     | -
 dimx                         | Size of scan                              | -     | -
 
