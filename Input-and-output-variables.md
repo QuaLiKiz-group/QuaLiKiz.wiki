@@ -190,7 +190,7 @@ ecoef11      | ![\langle n \rangle](http://mathurl.com/ybn53bqx.png)
 ecoef12      | ![(n_{LFS}-n_{HFS}) / \langle n \rangle](http://mathurl.com/y86tas9l.png) (Assymmetry factor)
 
 ### cftrans
-Ion transport coefficients following post-processing due to poloidal asymmetries. Imporant for heavy impurity transport.
+Ion transport coefficients following post-processing due to poloidal asymmetries. Important for heavy impurity transport.
  There are 6 columns corresponding to the different coefficients as defined below. The rows correspond to radial coordinates.
 This is then repeated for every ion. e.g., for 5 ions and 16 radial gridpoints, there will be 80 rows.
 
@@ -218,9 +218,9 @@ Consistency check on electron/ion particle transport. 100*(epf - (-dfe\*dne/dr +
 Consistency check on electron/ion energy transport. 100*(eef - (-chiee\*dTe/dr + (vece+vene+vere)\*Te) )/eef. Should be on the order of relacc2\*100.
 
 # Primitives
-The following files are also saved to disk. You are on your own here though!
+The following files are also saved to disk. They are primarily comprised of the quasilinear flux integrals evaluated at the solutions of the dispersion relation solver. The transport fluxes are built from these values, together with the nonlinear saturation rule.
 
-primi_meth_0 :
+phys_meth_0 :
     Lcirce
     Lcirci
     Lecirce
@@ -242,7 +242,7 @@ primi_meth_0 :
     kymaxETG
     kymaxITG
 
-primi_meth_1 :
+phys_meth_1 :
     Lcircgne
     Lcircgni
     Lcircgte
@@ -258,7 +258,7 @@ primi_meth_1 :
     Lpieggne
     Lpieggni
 
-primi_meth_2 :
+phys_meth_2 :
     Lecircce
     Lecircci
     Lecircgne
