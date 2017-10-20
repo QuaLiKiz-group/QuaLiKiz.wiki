@@ -126,26 +126,31 @@ ntheta is the resolution of parallel grid in the poloidal asymmetry calculation.
 
 # Output
 ## Fluxes
-The outputs of QuaLiKiz can be controlled using the `phys_meth` and `sepfluxes` inputs. If `phys_meth = 0`, only the total fluxes are saved. If `phys_meth >= 1`, the separate contributions of diffusivity, thermo pinch, and compressibility pinch to the particle flux are saved. If `phys_meth = 2`, the separate contributions of conductivity, thermo pinch, compressibility pinch, and rotodiffusion pinch to the energy flux are saved.
+The outputs of QuaLiKiz can be controlled using the `phys_meth` and `sepfluxes` inputs. If `phys_meth = 0`, only the total fluxes are saved. If `phys_meth >= 1`, the separate contributions of diffusivity, thermo pinch, and compressibility pinch to the particle flux are saved. If `phys_meth = 2`, the separate contributions of conductivity, thermo pinch, compressibility pinch, and rotodiffusion pinch to the energy flux are saved. These contributions are defined as follows:
 
-The separate contributions of ETG, ITG and TEM turbulence can be saved using `sepfluxes = 1`
+![\Gamma_s = -D_s \nabla n_s + n_s \left( V^{th}_{P,s} + V^{rot}_{P,s} + V^c_{P,s}  \right)](http://mathurl.com/y88oo8hm.png)
 
-All output files have the structure (flux name)(species [i|e])(mode [|ETG|ITG|TEM])_(style [GB|SI|cm])
+![q_s = -\chi_s n_s \nabla T_s + n_s T_s \left( V^{n}_{H,s} + V^{rot}_{H,s} + V^c_{H,s} \right)](http://mathurl.com/y9mc3ksh.png)
 
-Filename                     | Full name                                 | `phys_meth`
----------------------------- | ----------------------------------------- | ------------
-pf                           | Particle flux                             | 0
-ef                           | Heat flux                                 | 0
-vf                           | Momentum diffusivity                      | 0
-||
-df                           | Particle diffusivity                      | 1
-vc                           | Particle compressibility pinch            | 1
-vt                           | Particle thermo pinch                     | 1
-||
-chie                         | Heat conductivity                         | 2
-vec                          | Heat compressibility pinch                | 2
-ven                          | Heat thermo pinch                         | 2
-ver                          | Heat rotodiffusion pinch                  | 2
+The separate contributions of ETG, ITG and TEM turbulence can be saved using `sepfluxes = 1`                          
+
+All output files have the structure (flux name)(species [i|e])(mode [|ETG|ITG|TEM])_(style [GB|SI|cm])                
+
+Filename                     | Full name                                 | `phys_meth`  | Definition                  
+---------------------------- | ----------------------------------------- | ------------ | --------------------------------
+pf                           | Particle flux                             | 0            | ![\Gamma_s](http://mathurl.com/y8zne826.png)
+ef                           | Heat flux                                 | 0            | ![q_s](http://mathurl.com/y6vtfpen.png)
+vf                           | Momentum diffusivity                      | 0            | missing
+||                                          
+df                           | Particle diffusivity                      | 1            | ![D_s](http://mathurl.com/yckyqnl8.png)
+vt                           | Particle thermo pinch                     | 1            | ![- V^{th}_{P,s} \frac{T_s}{\nabla T_s}](http://mathurl.com/ydfyptuu.png)
+vr                           | Particle rotodiffusion pinch              | 1            | ![- V^{rot}_{P,s} \frac{C_{th}}{\nabla U}](http://mathurl.com/y9qu2wby.png)
+vc                           | Particle compressibility pinch            | 1            | ![- V^{th}_{P,s}](http://mathurl.com/yas8kd3t.png)
+||                                          
+chie                         | Heat conductivity                         | 2            | ![\chi_s](http://mathurl.com/y7e5tuag.png)
+ven                          | Heat thermo pinch                         | 2            | ![V^{n}_{H,s} \frac{n_s}{\nabla n_s}](http://mathurl.com/ycg8nx5f.png)
+ver                          | Heat rotodiffusion pinch                  | 2            | ![V^{rot}_{H,s} \frac{\nabla U}{C_{th}}](http://mathurl.com/ybrmujx2.png)
+vec                          | Heat compressibility pinch                | 2            | ![V^c_{H,s}](http://mathurl.com/y7npen8b.png)
 
 ## Growth rates and frequencies
 The found growth rates and frequecies are always saved to the file. Each row is the scan number, see [dimx](#Physical). Then, each column corrosponds to a different wavenumber, repeated `numsols` times.
