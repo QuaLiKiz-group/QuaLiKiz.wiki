@@ -59,8 +59,8 @@ typee                        | effect
 Filename                     | Full name                                 | Units         | Definition
 ---------------------------- | ----------------------------------------- | -----         | -------------------------------------------------------------------
 normni                       | Normalized density                        | -             | ![\frac{n_i}{n_e}](http://mathurl.com/ybax6kkc.png)
-Ai                           | Ion mass                                  | amu           | -
-Zi                           | Ion change                                | q<sub>e</sub> | -
+Ai                           | Ion mass                                  | proton masses | -
+Zi                           | Ion change                                | e             | -
 typei                        | Ion type                                  | -             | -
 
 The ion type can be:
@@ -92,7 +92,7 @@ Filename                     | Full name                                 | Units
 x                            | Normalized minor radius                   | -     | r/a
 rho                          | Normalized minor radius                   | -     | missing
 Bo                           | Magnetic field at magnetic axis           | T     | -
-Ro                           | Major Radius                              | m     | -
+Ro                           | missing                                   | m     | -
 R0                           | missing                                   | m     | missing
 Rmin                         | Minor radius                              | m     | -
 q                            | Safety factor                             | -     | -
