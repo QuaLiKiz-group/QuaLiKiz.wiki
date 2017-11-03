@@ -15,8 +15,8 @@ collmult                     | Multiplier in front of collisionality term, for s
 ETGmult                      | Multiplier in front of ETG saturation level, for sensitivity studies and tests
 rot_flag                     | If 0, rotation not included in dispersion relation (but still included for heavy impurity asymmetries). If 1, rotation is fully included. If 2, then rotation is only included for the outer half radius. This is default for integrated modelling due to the known limitation of QuaLiKiz to resolve the parallel-velocity-gradient destabilisation term, more important at inner radii (see J. Citrin et al., PPCF 2017).
 timeout                      | Time in seconds after which the code 'gives up' on a given solution. Important for reducing occasional difficult cases from being bottlenecks in integrated modelling. 30 is a recommended value.
-phys_meth                    | If 0, outputs only total fluxes. If 1, outputs additional separate particle diffusivity and pinches. If 2, further outputs separate heat diffusivity and pinches. See [output](#Output).
-separateflux                 | Ouput ITG/TEM seperated fluxes. See [output](#Output). ETG separated flux is also provided by default
+phys_meth                    | If 0, outputs only total fluxes. If 1, outputs additional separate particle diffusivity and pinches. If 2, further outputs separate heat diffusivity and pinches. See [output](#output).
+separateflux                 | Ouput ITG/TEM seperated fluxes. See [output](#output). ETG separated flux is also provided by default
 verbose                      | Verbose output to STDOUT/STDERR
 
 ## Physical
@@ -134,7 +134,7 @@ The outputs of QuaLiKiz can be controlled using the `phys_meth` and `sepfluxes` 
 
 The separate contributions of ETG, ITG and TEM turbulence can be saved using `sepfluxes = 1`                          
 
-All output files have the structure (flux name)(species [i|e])(mode [|ETG|ITG|TEM])_([style](#Styles) [GB|SI|cm])                
+All output files have the structure (flux name)(species [i|e])(mode [|ETG|ITG|TEM])_([style](#styles) [GB|SI|cm])                
 
 Filename                     | Full name                                 | `phys_meth`  | Definition                  
 ---------------------------- | ----------------------------------------- | ------------ | --------------------------------
