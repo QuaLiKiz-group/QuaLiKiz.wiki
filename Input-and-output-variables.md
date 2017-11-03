@@ -15,7 +15,7 @@ collmult                     | Multiplier in front of collisionality term, for s
 ETGmult                      | Multiplier in front of ETG saturation level, for sensitivity studies and tests
 rot_flag                     | If 0, rotation not included in dispersion relation (but still included for heavy impurity asymmetries). If 1, rotation is fully included. If 2, then rotation is only included for the outer half radius. This is default for integrated modelling due to the known limitation of QuaLiKiz to resolve the parallel-velocity-gradient destabilisation term, more important at inner radii (see J. Citrin et al., PPCF 2017).
 timeout                      | Time in seconds after which the code 'gives up' on a given solution. Important for reducing occasional difficult cases from being bottlenecks in integrated modelling. 30 is a recommended value.
-phys_meth                    | If 0, outputs only total fluxes. If 1, outputs additional separate particle diffusivity and pinches. If 2, further outputs separate heat diffusivity and pinches. See [output](#output).
+phys_meth                    | If 0, outputs only total fluxes. If 1, outputs additional separate particle diffusivity and pinches. If 2, further outputs separate heat diffusivity and pinches. See [output](#Output).
 separateflux                 | Ouput ITG/TEM seperated fluxes. See [output](#Output). ETG separated flux is also provided by default
 verbose                      | Verbose output to STDOUT/STDERR
 
@@ -134,7 +134,7 @@ The outputs of QuaLiKiz can be controlled using the `phys_meth` and `sepfluxes` 
 
 The separate contributions of ETG, ITG and TEM turbulence can be saved using `sepfluxes = 1`                          
 
-All output files have the structure (flux name)(species [i|e])(mode [|ETG|ITG|TEM])_(style [GB|SI|cm])                
+All output files have the structure (flux name)(species [i|e])(mode [|ETG|ITG|TEM])_([style](#Style) [GB|SI|cm])                
 
 Filename                     | Full name                                 | `phys_meth`  | Definition                  
 ---------------------------- | ----------------------------------------- | ------------ | --------------------------------
@@ -159,6 +159,24 @@ Filename                     | Full name                                 | `phys
 ---------------------------- | ----------------------------------------- | ------------
 gam                          | Growth rate                               | 0
 ome                          | Frequency                                 | 0
+
+## Styles
+There are three different output styles in QuaLiKiz. Two of them are the normalization: SI and GB (GyroBohm). SI speaks for itself, but note that all temperatures are in Joules! There is also a third style: cm. cm outputs are also in SI units, but then split into the contribution per wavenumber. 
+
+### GyroBohm
+We define the Gyrobohm scaling factor as:
+
+![\chi_{GB} \equiv \frac{\sqrt{m_{i,0}}T_e^{1.5}}{q_e^2 B_0^2 a}](http://mathurl.com/yak95o3w.png)
+
+with q<sub>e</sub> the elementary electron charge. Then all fluxes are scaled to dimensionless parameters.
+
+Variable                      | Scaling
+----------------------------- | ------------|
+chie and df                   | ![x_{GB} \equiv \frac{1}{\chi_{GB}}x_{SI}](http://mathurl.com/ydbetspf.png)
+vc, vec, ven, ver, vr, and vt | ![x_{GB} \equiv \frac{a}{\chi_{GB}}x_{SI}](http://mathurl.com/y7wqf5sm.png)
+ef                            | ![x_{GB} \equiv \frac{a}{n_s T_s \chi_{GB}}x_{SI}](http://mathurl.com/y7bdswsg.png)
+pf                            | ![x_{GB} \equiv \frac{a}{n_s \chi_{GB}}x_{SI}](http://mathurl.com/y7bhdnck.png)
+vf                            | ![x_{GB} \equiv \frac{a}{ \sqrt{T_s / m_s} n_s m_sR_0 \chi_{GB}}x_{SI}](http://mathurl.com/y9sk5zwn.png)
 
 ## Poloidal asymmetry
 ### ecoefs
