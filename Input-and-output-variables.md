@@ -143,14 +143,14 @@ ef                           | Heat flux                                 | 0    
 vf                           | Momentum diffusivity                      | 0            | missing
 ||                                          
 df                           | Particle diffusivity                      | 1            | ![D_s](http://mathurl.com/yckyqnl8.png)
-vt                           | Particle thermo pinch                     | 1            | ![- V^{th}_{P,s} \frac{T_s}{\nabla T_s}](http://mathurl.com/ydfyptuu.png)
-vr                           | Particle rotodiffusion pinch              | 1            | ![- V^{rot}_{P,s} \frac{C_{th}}{\nabla U}](http://mathurl.com/y9qu2wby.png)
-vc                           | Particle compressibility pinch            | 1            | ![- V^{th}_{P,s}](http://mathurl.com/yas8kd3t.png)
+vt                           | Particle thermo pinch                     | 1            | ![V^{th}_{P,s}](http://mathurl.com/y9z8t8fg.png)
+vr                           | Particle rotodiffusion pinch              | 1            | ![V^{rot}_{P,s}](http://mathurl.com/y9ldb3dy.png)
+vc                           | Particle compressibility pinch            | 1            | ![V^{th}_{P,s}](http://mathurl.com/y9z8t8fg.png)
 ||                                          
 chie                         | Heat conductivity                         | 2            | ![\chi_s](http://mathurl.com/y7e5tuag.png)
-ven                          | Heat thermo pinch                         | 2            | ![V^{n}_{H,s} \frac{n_s}{\nabla n_s}](http://mathurl.com/ycg8nx5f.png)
-ver                          | Heat rotodiffusion pinch                  | 2            | ![V^{rot}_{H,s} \frac{\nabla U}{C_{th}}](http://mathurl.com/ybrmujx2.png)
-vec                          | Heat compressibility pinch                | 2            | ![V^c_{H,s}](http://mathurl.com/y7npen8b.png)
+ven                          | Heat thermo pinch                         | 2            | ![V^{n}_{H,s}](http://mathurl.com/y9uhkzlk.png)
+ver                          | Heat rotodiffusion pinch                  | 2            | ![V^{rot}_{H,s}](http://mathurl.com/y9wte829.png)
+vec                          | Heat compressibility pinch                | 2            | ![V^c_{H,s}](http://mathurl.com/ybotmwkt.png)
 
 ## Growth rates and frequencies
 The found growth rates and frequecies are always saved to the file. Each row is the scan number, see [dimx](#Physical). Then, each column corrosponds to a different wavenumber, repeated `numsols` times.
