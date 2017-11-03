@@ -134,7 +134,7 @@ The outputs of QuaLiKiz can be controlled using the `phys_meth` and `sepfluxes` 
 
 The separate contributions of ETG, ITG and TEM turbulence can be saved using `sepfluxes = 1`                          
 
-All output files have the structure (flux name)(species [i|e])(mode [|ETG|ITG|TEM])_([style](#Style) [GB|SI|cm])                
+All output files have the structure (flux name)(species [i|e])(mode [|ETG|ITG|TEM])_([style](#Styles) [GB|SI|cm])                
 
 Filename                     | Full name                                 | `phys_meth`  | Definition                  
 ---------------------------- | ----------------------------------------- | ------------ | --------------------------------
