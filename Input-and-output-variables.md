@@ -104,7 +104,12 @@ While not input per-se, it is also outputted to the 'debug' folder together with
 
 Filename                     | Full name                                 | Units | Definition
 ---------------------------- | ----------------------------------------- | ----- | -------------------------------------------------------------------
-Nustar                       | Collisionality                            | -     | missing
+Nustar                       | Collisionality                            | -     | ![\nu^*=\nu\tau_{bounce} \\
+\nu\equiv914.7Z_{eff}n_e{\Lambda}T_e^{-1.5} \\
+\Lambda\equiv15.2-0.5ln(0.1n_e)+ln(T_e) \\
+\tau_{bounce}\equiv\frac{qR_om_e}{{(\frac{x}{R_{min}})^{1.5}T_e10^3q_e}} \\
+\mathrm{Where~n_e~[10^{19}m^{-3}]~and~Te~[keV]}
+](http://mathurl.com/ya9pkjf5.png
 Zeff                         | Effective ion charge                      | -     | ![Z_{eff} \equiv \frac{\sum_i n_i Z_i^2}{\sum_i n_i Z_i} = \frac{\sum_i n_i Z_i^2}{n_e}](http://mathurl.com/y9ydd9q8.png)
 modeflag                     | Important mode                            | -     | -
 
