@@ -97,7 +97,7 @@ Ro                           | Radial vector major radius of flux surface. Can i
 Rmin                         | Minor radius                              | m     | -
 q                            | Safety factor                             | -     | -
 smag                         | Magnetic shear                            | -     | ![r \frac{q'}{q}](http://mathurl.com/y9affqs8.png)
-alpha                        | MHD alpha                                 | -     | ![\alpha_{MHD}\equiv{q^2}\sum_s\beta_s\left(\frac{R}{L_{T_s}} + \frac{R}{L_{n_s}}\right)](http://mathurl.com/y8jrt52d)
+alpha                        | MHD alpha                                 | -     | ![\alpha_{MHD}\equiv{q^2}\sum_s\beta_s\left(\frac{R}{L_{T_s}} + \frac{R}{L_{n_s}}\right)](http://mathurl.com/y8jrt52d.png)
 
 ## Debug
 While not input per-se, it is also outputted to the 'debug' folder together with the other input parameters.
