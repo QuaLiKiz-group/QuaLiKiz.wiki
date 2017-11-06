@@ -126,13 +126,13 @@ ntheta is the resolution of parallel grid in the poloidal asymmetry calculation.
 
 # Output
 ## Fluxes
-The outputs of QuaLiKiz can be controlled using the `phys_meth` and `sepfluxes` inputs. If `phys_meth = 0`, only the total fluxes are saved. If `phys_meth >= 1`, the separate contributions of diffusivity, thermo pinch, and compressibility pinch to the particle flux are saved. If `phys_meth = 2`, the separate contributions of conductivity, thermo pinch, compressibility pinch, and rotodiffusion pinch to the energy flux are saved. These contributions are defined as follows:
+The outputs of QuaLiKiz can be controlled using the `phys_meth` and `sepfluxes` inputs. If `phys_meth = 0`, only the total fluxes are saved. If `phys_meth >= 1`, the separate contributions of diffusivity, thermodiffusive pinch, pure convective pinch, and rotodiffusion to the particle flux are saved. If `phys_meth = 2`, then similar separation of the heat flux is also carried out. These contributions are defined as follows:
 
 ![\Gamma_s = -D_s \nabla n_s + n_s \left( V^{th}_{P,s} + V^{rot}_{P,s} + V^c_{P,s}  \right)](http://mathurl.com/y88oo8hm.png)
 
 ![q_s = -\chi_s n_s \nabla T_s + n_s T_s \left( V^{n}_{H,s} + V^{rot}_{H,s} + V^c_{H,s} \right)](http://mathurl.com/y9mc3ksh.png)
 
-The separate contributions of ETG, ITG and TEM turbulence can be saved using `sepfluxes = 1`                          
+The separate contributions of ITG and TEM turbulence can be saved using `sepfluxes = 1`. The separate contribution of ETG flux is saved as default                          
 
 All output files have the structure (flux name)(species [i|e])(mode [|ETG|ITG|TEM])_([style](#styles) [GB|SI|cm])                
 
@@ -140,7 +140,7 @@ Filename                     | Full name                                 | `phys
 ---------------------------- | ----------------------------------------- | ------------ | --------------------------------
 pf                           | Particle flux                             | 0            | ![\Gamma_s](http://mathurl.com/y8zne826.png)
 ef                           | Heat flux                                 | 0            | ![q_s](http://mathurl.com/y6vtfpen.png)
-vf                           | Momentum diffusivity                      | 0            | missing
+vf                           | Momentum diffusivity                      | 0            | ![\Pi_s]
 ||                                          
 df                           | Particle diffusivity                      | 1            | ![D_s](http://mathurl.com/yckyqnl8.png)
 vt                           | Particle thermo pinch                     | 1            | ![V^{th}_{P,s}](http://mathurl.com/y9z8t8fg.png)
