@@ -136,21 +136,21 @@ The separate contributions of ITG and TEM turbulence can be saved using `sepflux
 
 All output files have the structure (flux name)(species [i|e])(mode [|ETG|ITG|TEM])_([style](#styles) [GB|SI|cm])                
 
-Filename                     | Full name                                 | `phys_meth`  | Definition                  
+Filename                     | Full name (units refer to SI outputs only)                                | `phys_meth`  | Definition                  
 ---------------------------- | ----------------------------------------- | ------------ | --------------------------------
-pf                           | Particle flux                             | 0            | ![\Gamma_s](http://mathurl.com/y8zne826.png)
-ef                           | Heat flux                                 | 0            | ![q_s](http://mathurl.com/y6vtfpen.png)
-vf                           | Momentum diffusivity                      | 0            | ![\Pi_s]
+pf                           | Particle flux  [1/(s^-1m^2)                           | 0            | ![\Gamma_s](http://mathurl.com/y8zne826.png)
+ef                           | Heat flux [W/m^2]                                | 0            | ![q_s](http://mathurl.com/y6vtfpen.png)
+vf                           | Momentum flux [kg m^-1 s^-1]                   | 0            | ![\Pi_s](http://mathurl.com/yauzualg)
 ||                                          
-df                           | Particle diffusivity                      | 1            | ![D_s](http://mathurl.com/yckyqnl8.png)
-vt                           | Particle thermo pinch                     | 1            | ![V^{th}_{P,s}](http://mathurl.com/y9z8t8fg.png)
-vr                           | Particle rotodiffusion pinch              | 1            | ![V^{rot}_{P,s}](http://mathurl.com/y9ldb3dy.png)
-vc                           | Particle compressibility pinch            | 1            | ![V^{th}_{P,s}](http://mathurl.com/y9z8t8fg.png)
+df                           | Particle diffusivity [m^2/s]                     | 1            | ![D_s](http://mathurl.com/yckyqnl8.png)
+vt                           | Particle thermodiffusion [m/s]                    | 1            | ![V^{th}_{P,s}](http://mathurl.com/y9z8t8fg.png)
+vr                           | Particle rotodiffusion [m/s]                  | 1            | ![V^{rot}_{P,s}](http://mathurl.com/y9ldb3dy.png)
+vc                           | Particle pure convective term [m/s]            | 1            | ![V^{c}_{P,s}](http://mathurl.com/y9z8t8fg.png)
 ||                                          
-chie                         | Heat conductivity                         | 2            | ![\chi_s](http://mathurl.com/y7e5tuag.png)
-ven                          | Heat thermo pinch                         | 2            | ![V^{n}_{H,s}](http://mathurl.com/y9uhkzlk.png)
-ver                          | Heat rotodiffusion pinch                  | 2            | ![V^{rot}_{H,s}](http://mathurl.com/y9wte829.png)
-vec                          | Heat compressibility pinch                | 2            | ![V^c_{H,s}](http://mathurl.com/ybotmwkt.png)
+chie                         | Heat conductivity [m^2/s]                        | 2            | ![\chi_s](http://mathurl.com/y7e5tuag.png)
+ven                          | Heat thermodiffusion [m/s]                     | 2            | ![V^{n}_{H,s}](http://mathurl.com/y9uhkzlk.png)
+ver                          | Heat rotodiffusion [m/s]                 | 2            | ![V^{rot}_{H,s}](http://mathurl.com/y9wte829.png)
+vec                          | Heat pure convective term [m/s]               | 2            | ![V^c_{H,s}](http://mathurl.com/ybotmwkt.png)
 
 ## Growth rates and frequencies
 The found growth rates and frequecies are always saved to the file. Each row is the scan number, see [dimx](#Physical). Then, each column corrosponds to a different wavenumber, repeated `numsols` times.
