@@ -78,7 +78,7 @@ All rotational inputs are normalized by the reference velocity ![c_{ref} \equiv 
 
 Filename                     | Full name                                 | Units | Definition
 ---------------------------- | ----------------------------------------- | ----- | -------------------------------------------------------------------
-Aupar                        | Parallel velocity gradient                | -     | ![-\frac{dv_{par}}{dr}\frac{R_0}{c_{ref}}] (http://mathurl.com/y6wxkfvv.png)
+Aupar                        | Parallel velocity gradient                | -     | (http://mathurl.com/y6wxkfvv.png)
 Autor                        | Toroidal velocity gradient                | -     | ![-\frac{dv_{tor}}{dr}\frac{R_0}{c_{ref}}] (http://mathurl.com/y7h639dg.png)
 Machpar                      | Parallel velocity                         | -     | ![v_{par}/c_{ref}] (http://mathurl.com/y89lh4zq.png)
 Machtor                      | Toroidal velocity                         | -     | ![v_{tor}/c_{ref}] (http://mathurl.com/yascah6k.png)
