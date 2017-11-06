@@ -35,9 +35,9 @@ An                           | Logarithmic density gradient              | -    
 At                           | Logarithmic temperature gradient          | -     | ![At_s \equiv - \frac{R_0}{T_s} \frac{\text{d} T_s}{\text{d}{r}}}](http://mathurl.com/y8a69k5l.png)
 T                            | Temperature                               | keV   | -
 anis                         | Temperature anisotropy                    | -     | ![\left( \frac{T_\perp}{T_\parallel} \right)_{LFS}](http://mathurl.com/y93c5jo7.png)
-denisdr                      | Radial gradient of temperature anisotropy | -     | -
+danisdr                      | Radial gradient of temperature anisotropy | -     | -
 
-The temperature anisotropy is defined on the low-field-side. The T definition of QuaLiKiz is defined as T_perp. The profile of the perpendicular temperature (and hence the temperature anisotropy along the field line is set according to the mirror force (Bilate NF 2014)
+The temperature anisotropy is defined on the low-field-side. The T definition of QuaLiKiz is defined as T_perp. The profile of the perpendicular temperature (and hence the temperature anisotropy along the field line is set according to the mirror force (Bilato NF 2014 doi:10.1088/0029-5515/54/7/072003)
 
 ## Electrons
 
