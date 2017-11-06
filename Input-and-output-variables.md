@@ -90,10 +90,10 @@ gammaE                       | Perpendicular ExB flow shear              | -    
 Filename                     | Full name                                 | Units | Definition
 ---------------------------- | ----------------------------------------- | ----- | -------------------------------------------------------------------
 x                            | Normalized minor radius                   | -     | r/a
-rho                          | Normalized toroidal flux coordinate       | -     | 
+rho                          | Normalized toroidal flux coordinate. Not actually used in QuaLiKiz but if input provenance is from an integrated modelling run, can be convenient to have       | -     | 
 Bo                           | Magnetic field at magnetic axis           | T     | -
-Ro                           | missing                                   | m     | -
-R0                           | missing                                   | m     | missing
+R0                           | Scalar geometric major radius on magnetic axis   | m     | -
+Ro                           | Radial vector major radius of flux surface. Can include Shafranov shift | m     | 
 Rmin                         | Minor radius                              | m     | -
 q                            | Safety factor                             | -     | -
 smag                         | Magnetic shear                            | -     | ![r \frac{q'}{q}](http://mathurl.com/y9affqs8.png)
