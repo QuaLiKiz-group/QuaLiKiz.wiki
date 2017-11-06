@@ -138,9 +138,9 @@ All output files have the structure (flux name)(species [i|e])(mode [|ETG|ITG|TE
 
 Filename                     | Full name (units refer to SI outputs only)                                | `phys_meth`  | Definition                  
 ---------------------------- | ----------------------------------------- | ------------ | --------------------------------
-pf                           | Particle flux  [1/(s^-1m^2)                           | 0            | ![\Gamma_s](http://mathurl.com/y8zne826.png)
-ef                           | Heat flux [W/m^2]                                | 0            | ![q_s](http://mathurl.com/y6vtfpen.png)
-vf                           | Momentum flux [kg m^-1 s^-1]                   | 0            | ![\Pi_s](http://mathurl.com/yauzualg)
+pf                           | Particle flux  [m^-2 s^-1]                           | 0            | ![\Gamma_s](http://mathurl.com/y8zne826.png)
+ef                           | Heat flux [W m^-2]                                | 0            | ![q_s](http://mathurl.com/y6vtfpen.png)
+vf                           | Angular momentum flux [kg s^-2]                   | 0            | ![\Pi_s](http://mathurl.com/yauzualg)
 ||                                          
 df                           | Particle diffusivity [m^2/s]                     | 1            | ![D_s](http://mathurl.com/yckyqnl8.png)
 vt                           | Particle thermodiffusion [m/s]                    | 1            | ![V^{th}_{P,s}](http://mathurl.com/y9z8t8fg.png)
@@ -176,7 +176,7 @@ chie and df                   | ![x_{GB} \equiv \frac{1}{\chi_{GB}}x_{SI}](http:
 vc, vec, ven, ver, vr, and vt | ![x_{GB} \equiv \frac{a}{\chi_{GB}}x_{SI}](http://mathurl.com/y7wqf5sm.png)
 ef                            | ![x_{GB} \equiv \frac{a}{n_s T_s \chi_{GB}}x_{SI}](http://mathurl.com/y7bdswsg.png)
 pf                            | ![x_{GB} \equiv \frac{a}{n_s \chi_{GB}}x_{SI}](http://mathurl.com/y7bhdnck.png)
-vf                            | ![x_{GB} \equiv \frac{a}{ \sqrt{T_s / m_s} n_s m_sR_0 \chi_{GB}}x_{SI}](http://mathurl.com/y9sk5zwn.png)
+vf                            | ![x_{GB} \equiv \frac{a}{ \sqrt{2T_s / m_s} n_s m_sR_0 \chi_{GB}}x_{SI}](http://mathurl.com/ybqst9wx.png)
 
 ## Poloidal asymmetry
 ### ecoefs
