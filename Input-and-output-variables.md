@@ -69,8 +69,8 @@ typei                        | effect
 ---------------------------- | -------------------------
 1                            | Active ions
 2                            | Adiabatic ions
-3                            | Tracer (i.e. for heavy impurities). Note: ninorm is arbritrary
-4                            | Tracer, but include the impact on Zeff and collisionality. Note: ninorm has to obey quasineutrality
+3                            | Tracer (i.e. for heavy impurities). Note: ninorm input is arbitrary for this case
+4                            | Tracer in dispersion relation, but include the impact on Zeff and collisionality. Note: ninorm has to obey quasineutrality in this case
 
 
 ## Rotation
