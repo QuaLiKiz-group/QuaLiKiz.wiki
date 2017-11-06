@@ -180,8 +180,7 @@ vf                            | ![x_{GB} \equiv \frac{a}{ \sqrt{2T_s / m_s} n_s 
 
 ## Poloidal asymmetry
 ### ecoefs
-Poloidal asymmetry 'e-coefficients' calculated for benchmarking with GKW and NEO and for calculating the cftrans 
-coefficients. There are 13 such coefficients. This array contains 13 columns (1 per coefficient), and nion+1 rows. 
+Poloidal asymmetry 'e-coefficients' are calculated for computing the corrections to particle fluxes due poloidal asymmetries important to heavy impurities. See J. Citrin PPCF 2017, C Angioni et al. 2012 Phys. Plasmas 19 122311, C Angioni et al. 2014 Nucl. Fusion 54 083028. There are 13 such coefficients. This array contains 13 columns (1 per coefficient), and nion+1 rows. 
 The 1st row corresponds to electrons, and the next rows to the ions. This is repeated for each radial point. 
 
 We use the following auxilliary definitions:
@@ -214,7 +213,7 @@ ecoef12      | ![(n_{LFS}-n_{HFS}) / \langle n \rangle](http://mathurl.com/y86ta
 
 ### cftrans
 Ion transport coefficients following post-processing due to poloidal asymmetries. Important for heavy impurity transport.
- There are 6 columns corresponding to the different coefficients as defined below. The rows correspond to radial coordinates.
+There are 6 columns corresponding to the different coefficients as defined below. The rows correspond to radial coordinates.
 This is then repeated for every ion. e.g., for 5 ions and 16 radial gridpoints, there will be 80 rows.
 
 Filename     | Full name                                 | Definition                                              
@@ -222,9 +221,9 @@ Filename     | Full name                                 | Definition
 cftrans1     | Generalized diffusivity                   | ![D \cdot \mathrm{ecoef0}](http://mathurl.com/yayrjwqs.png)
 cftrans2     | Generalized thermo pinch                  | ![V_t \cdot \mathrm{ecoef0}](http://mathurl.com/ycjqlcqr.png)
 cftrans3     | Generalized compression pinch             | ![V_c \cdot \mathrm{ecoef0}](http://mathurl.com/y7gx8tlu.png)
-cftrans4     | 2D thermo pinch                           | ![\frac{1}{R} A_{ti} D \left(\mathrm{ecoef1} - \mathrm{ecoef3} \frac{m({\Omega_{tor}}R)^2}{2T} \right)](http://mathurl.com/ya84rewg.png)            
-cftrans5     | 2D rotodiffusion pinch                    | ![\frac{2}{R} D \cdot M \cdot \mathrm{Aupar} \cdot (c_{ref}/c_{th}) \sqrt{1+(\epsilon/q)^2} \mathrm{ecoef3}](http://mathurl.com/ycgrv6jw.png)       
-cftrans6     | 2D Pure pinch                             | ![\frac{1}{R} D \left(\mathrm{ecoef2} - \mathrm{ecoef7} - 2M^2 \left( \mathrm{ecoef8} + \mathrm{ecoef9} \right) \right)](http://mathurl.com/ybcqwvs3.png)
+cftrans4     | 2D thermodiffusion                           | ![\frac{1}{R} A_{ti} D \left(\mathrm{ecoef1} - \mathrm{ecoef3} \frac{m({\Omega_{tor}}R)^2}{2T} \right)](http://mathurl.com/ya84rewg.png)            
+cftrans5     | 2D rotodiffusion                     | ![\frac{2}{R} D \cdot M \cdot \mathrm{Aupar} \cdot (c_{ref}/c_{th}) \sqrt{1+(\epsilon/q)^2} \mathrm{ecoef3}](http://mathurl.com/ycgrv6jw.png)       
+cftrans6     | 2D pure convective term                             | ![\frac{1}{R} D \left(\mathrm{ecoef2} - \mathrm{ecoef7} - 2M^2 \left( \mathrm{ecoef8} + \mathrm{ecoef9} \right) \right)](http://mathurl.com/ybcqwvs3.png)
  
 Where D is the ion particle diffusivity as calculated without poloidal asymmmetries.                                 
 
