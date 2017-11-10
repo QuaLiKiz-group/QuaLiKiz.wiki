@@ -140,7 +140,7 @@ Filename                     | Full name (units refer to SI outputs only)       
 ---------------------------- | ----------------------------------------- | ------------ | --------------------------------
 pf                           | Particle flux  [m^-2 s^-1]                           | 0            | ![\Gamma_s](http://mathurl.com/y8zne826.png)
 ef                           | Heat flux [W m^-2]                                | 0            | ![q_s](http://mathurl.com/y6vtfpen.png)
-vf                           | Angular momentum flux [kg s^-2]                   | 0            | ![\Pi_s](http://mathurl.com/yauzualg)
+vf                           | Angular momentum flux [kg s^-2]                   | 0            | ![\Pi_s](http://mathurl.com/yauzualg.png)
 ||                                          
 df                           | Particle diffusivity [m^2/s]                     | 1            | ![D_s](http://mathurl.com/yckyqnl8.png)
 vt                           | Particle thermodiffusion [m/s]                    | 1            | ![V^{th}_{P,s}](http://mathurl.com/y9z8t8fg.png)
