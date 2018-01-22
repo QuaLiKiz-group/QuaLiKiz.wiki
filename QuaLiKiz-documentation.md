@@ -17,8 +17,8 @@ You will find below an updated documentation about:
 * [Quasilinear versus nonlinear fluxes: Citrin PoP 2012](https://github.com/QuaLiKiz-group/QuaLiKiz-documents/blob/master/journal_publications/citrin2012POP_GENEQLKlows.pdf)
 * [**Recommended 1st reading, summarizing previous publications**: linear and quasilinear flux derivation and validation against both nonlinear codes and experimental results: Bourdelle, Habilitation à Diriger des Recherches 2015](https://github.com/QuaLiKiz-group/QuaLiKiz-documents/blob/master/reports/HDR_bourdelle_jan2015_final_more_details.pdf)
 * [Linear gyrokinetic impact of s-alpha: QuaLiKiz vs GENE: Linder internship report 2016](https://github.com/QuaLiKiz-group/QuaLiKiz-documents/blob/master/reports/linder_oliver_internship_report_160902.pdf)
-* [Recent numerical updates, and results in the integrated modeling framework: Citrin oral Varenna 2016](https://github.com/QuaLiKiz-group/QuaLiKiz-documents/blob/master/conferences/JCitrin%20Varenna%202016%20qualikiz%20talk.pdf) and [Citrin PPCF 2017 accepted](https://github.com/QuaLiKiz-group/QuaLiKiz-documents/blob/master/journal_publications/citrinPPCF2017preprint.pdf)
-* QuaLiKiz tutorial for JINTRAC/TRANSP users
+* [Recent numerical updates, and results in the integrated modeling framework: Citrin oral Varenna 2016](https://github.com/QuaLiKiz-group/QuaLiKiz-documents/blob/master/conferences/JCitrin%20Varenna%202016%20qualikiz%20talk.pdf) and [Citrin PPCF 2017 accepted]
+* [QuaLiKiz tutorial for JETTO/TRANSP users, January 2018](https://github.com/QuaLiKiz-group/QuaLiKiz-documents/blob/master/journal_publications/citrinPPCF2017preprint.pdf)
 
 ## QuaLiKiz in integrated modelling framework, compared to measurements
 * [QuaLiKiz in CRONOS to model the density profile evolution at JET: Baiocchi NF 2015](https://github.com/QuaLiKiz-group/QuaLiKiz-documents/blob/master/journal_publications/baiocchi_nf2015.pdf)
