@@ -89,12 +89,12 @@ gammaE                       | Perpendicular ExB flow shear              | -    
 
 Filename                     | Full name                                 | Units | Definition
 ---------------------------- | ----------------------------------------- | ----- | -------------------------------------------------------------------
-x                            | Normalized midplane-averaged minor radius of flux surface. (r_out + r_in) / 2 / Rmin    | -     | ![\frac{r}{a} = \frac{r_{\text{out}} + r_{\text{in}}}{r_{\text{out,LCFS}} + r_{\text{in,LCFS}}}](http://mathurl.com/y9hjbkg7.png)
-Ro                           | Midplane-averaged major radius of flux surface. Can include Shafranov shift. (R_out + R_in) / 2  | m     | 
+x                            | Normalized midplane-averaged minor radius of flux surface.    | -     | ![\frac{r}{a} = \frac{r_{\text{out}} + r_{\text{in}}}{r_{\text{out,LCFS}} + r_{\text{in,LCFS}}}](http://mathurl.com/y9hjbkg7.png)
+Ro                           | Midplane-averaged major radius of flux surface. Can include Shafranov shift.  | m     | ![\frac{R_{\text{out}} + R_{\text{in}}}{2}](http://mathurl.com/yb8hmra4.png)
 rho                          | Normalized toroidal flux coordinate. Not actually used in QuaLiKiz but if input provenance is from an integrated modelling run, can be convenient to have           | -     | -
 Bo                           | Magnetic field at magnetic axis           | T     | -
-R0                           | Midplane-averaged major radius of last-closed-flux-surface. (R_out + R_in) / 2   | m     | -
-Rmin                         | Midplane-averaged minor radius of last-closed-flux-surface (r_out + r_in) / 2   | m     | -
+R0                           | Midplane-averaged major radius of last-closed-flux-surface.   | m     | ![\frac{R_{\text{out,LCFS}} + R_{\text{in,LCFS}}}{2}](http://mathurl.com/y79g4clu.png)
+Rmin                         | Midplane-averaged minor radius of last-closed-flux-surface.   | m     | ![\frac{r_{\text{out,LCFS}} + r_{\text{in,LCFS}}}{2}](http://mathurl.com/y7sfqdll.png)
 q                            | Safety factor                             | -     | -
 smag                         | Magnetic shear                            | -     | ![r \frac{q'}{q}](http://mathurl.com/y9affqs8.png)
 alpha                        | MHD alpha                                 | -     | ![\alpha_{MHD}\equiv{q^2}\sum_s\beta_s\left(\frac{R}{L_{T_s}} + \frac{R}{L_{n_s}}\right)](http://mathurl.com/y8jrt52d.png)
