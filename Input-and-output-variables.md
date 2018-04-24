@@ -89,7 +89,7 @@ gammaE                       | Perpendicular ExB flow shear              | -    
 
 Filename                     | Full name                                 | Units | Definition
 ---------------------------- | ----------------------------------------- | ----- | -------------------------------------------------------------------
-x                            | Normalized midplane-averaged minor radius of flux surface. (r_out + r_in) / 2 / Rmin    | -     | r/a
+x                            | Normalized midplane-averaged minor radius of flux surface. (r_out + r_in) / 2 / Rmin    | -     | ![\frac{r}{a} = \frac{r_{\text{out}} + r_{\text{in}}}{r_{\text{out,LCFS}} + r_{\text{in,LCFS}}}](http://mathurl.com/y9hjbkg7.png)
 Ro                           | Midplane-averaged major radius of flux surface. Can include Shafranov shift. (R_out + R_in) / 2  | m     | 
 rho                          | Normalized toroidal flux coordinate. Not actually used in QuaLiKiz but if input provenance is from an integrated modelling run, can be convenient to have           | -     | -
 Bo                           | Magnetic field at magnetic axis           | T     | -
