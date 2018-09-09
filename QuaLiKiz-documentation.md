@@ -19,7 +19,7 @@ You will find below an updated documentation about:
 * [Linear gyrokinetic impact of s-alpha: QuaLiKiz vs GENE: Linder internship report 2016](https://github.com/QuaLiKiz-group/QuaLiKiz-documents/blob/master/reports/linder_oliver_internship_report_160902.pdf)
 * [Recent numerical updates, and results in the integrated modeling framework: Citrin oral Varenna 2016](https://github.com/QuaLiKiz-group/QuaLiKiz-documents/blob/master/conferences/JCitrin%20Varenna%202016%20qualikiz%20talk.pdf) and [Citrin PPCF 2017 accepted](https://github.com/QuaLiKiz-group/QuaLiKiz-documents/blob/master/journal_publications/citrinPPCF2017preprint.pdf)
 * [QuaLiKiz tutorial for JETTO/TRANSP users, January 2018](https://github.com/QuaLiKiz-group/QuaLiKiz-documents/blob/master/journal_publications/citrinPPCF2017preprint.pdf)
-* [**Recommended reading for detailed derivation of the dispersion relation**: Cole Stephens, QuaLiKiz Derivation (2018) (https://github.com/QuaLiKiz-group/QuaLiKiz-documents/blob/master/reports/stephens_qualiKiz_derivation.pdf)
+* [**Recommended reading for detailed derivation of the dispersion relation**: Cole Stephens, QuaLiKiz Derivation (2018)] (https://github.com/QuaLiKiz-group/QuaLiKiz-documents/blob/master/reports/stephens_qualiKiz_derivation.pdf)
 
 ## QuaLiKiz in integrated modelling framework, compared to measurements
 * [QuaLiKiz in CRONOS to model the density profile evolution at JET: Baiocchi NF 2015](https://github.com/QuaLiKiz-group/QuaLiKiz-documents/blob/master/journal_publications/baiocchi_nf2015.pdf)
