@@ -91,7 +91,7 @@ Filename                     | Full name                                 | Units
 ---------------------------- | ----------------------------------------- | ----- | -------------------------------------------------------------------
 x                            | Midplane-averaged minor radius of flux surface, normalized by midplane-averaged minor radius of last-closed-flux-surface.    | -     | ![\frac{r}{a} = \frac{r}{R_{\text{min}}} = \frac{r_{\text{out}} + r_{\text{in}}}{r_{\text{out,LCFS}} + r_{\text{in,LCFS}}}](http://mathurl.com/ya4nbkhu.png)
 Ro                           | Midplane-averaged major radius of flux surface. Can include Shafranov shift.  | m     | ![\frac{R_{\text{out}} + R_{\text{in}}}{2}](http://mathurl.com/yb8hmra4.png)
-rho                          | Normalized toroidal flux coordinate. Not actually used in QuaLiKiz but if input provenance is from an integrated modelling run, can be convenient to have           | -     | -
+rho                          | Normalized toroidal flux coordinate. Only used in QuaLiKiz to set the non-rotation region when using `rot_flag=2` | -     | -
 Bo                           | Magnetic field at magnetic axis           | T     | -
 R0                           | Midplane-averaged major radius of last-closed-flux-surface.   | m     | ![\frac{R_{\text{out,LCFS}} + R_{\text{in,LCFS}}}{2}](http://mathurl.com/y79g4clu.png)
 Rmin                         | Midplane-averaged minor radius of last-closed-flux-surface.   | m     | ![\frac{r_{\text{out,LCFS}} + r_{\text{in,LCFS}}}{2}](http://mathurl.com/y7sfqdll.png)
