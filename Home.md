@@ -1,5 +1,5 @@
 # Welcome to the QuaLiKiz wikipages!
-
+This project has been archived, and the wikipages can now be found at https://gitlab.com/qualikiz-group/QuaLiKiz/wikis. If you got here via qualikiz.com, please clear your browser cache. For example for chrome: https://salferrarello.com/chrome-clear-redirect-cache/
 ## What is QuaLiKiz?
 QuaLiKiz is a quasilinear gyrokinetic tokamak transport model rapid enough to allow systematic interface with
 experiments. The quasilinear approximation is justified over a wide range of tokamak core parameters where nonlinear and quasilinear turbulent fluxes have been shown to agree. QuaLiKiz computes quasilinear gyrokinetic turbulent heat, particle
